@@ -1,0 +1,60 @@
+Folder PATH listing for volume Windows
+Volume serial number is 749E-50E7
+C:.
+¦   .env
+¦   .env.example
+¦   .gitignore
+¦   api_docs.md
+¦   checklist.md
+¦   cli.py
+¦   contributing.md
+¦   license
+¦   quickstart.md
+¦   README.md
+¦   requirements.txt
+¦   run_tests.py
+¦   setup.py
+¦   structure.txt
+¦   tests.yml
+¦   
++---.pytest_cache
+¦   ¦   .gitignore
+¦   ¦   CACHEDIR.TAG
+¦   ¦   README.md
+¦   ¦   
+¦   +---v
+¦       +---cache
+¦               nodeids
+¦               stepwise
+¦               
++---bot
+¦   ¦   client.py
+¦   ¦   logging_config.py
+¦   ¦   orders.py
+¦   ¦   validators.py
+¦   ¦   __init__.py
+¦   ¦   
+¦   +---__pycache__
+¦           client.cpython-314.pyc
+¦           logging_config.cpython-314.pyc
+¦           orders.cpython-314.pyc
+¦           validators.cpython-314.pyc
+¦           __init__.cpython-314.pyc
+¦           
++---logs
+¦       example_limit_order.log
+¦       example_market_order.log
+¦       trading_bot.log
+¦       
++---tests
+    ¦   test_client.py
+    ¦   test_orders.py
+    ¦   test_validators.py
+    ¦   __init__.py
+    ¦   
+    +---__pycache__
+            test_client.cpython-314-pytest-7.4.3.pyc
+            test_orders.cpython-314-pytest-7.4.3.pyc
+            test_validators.cpython-314-pytest-7.4.3.pyc
+            __init__.cpython-314.pyc
+            
